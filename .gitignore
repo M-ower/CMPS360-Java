@@ -1,0 +1,8 @@
+# Java compiled files
+*.class
+
+# Temporary backup files
+Module2/Swing_old
+
+# VS Code settings
+.vscode/
