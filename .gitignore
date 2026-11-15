@@ -6,3 +6,6 @@ Module2/Swing_old
 
 # VS Code settings
 .vscode/
+# .NET build output
+**/bin/
+**/obj/
