@@ -1,0 +1,37 @@
+# Conference Ticket Booking System - Test Results
+
+## Test 1: Successful Booking
+- Entered a customer name and valid email.
+- Booked 12 tickets.
+- Result: Booking was successful and 38 tickets remained.
+
+## Test 2: Multiple Bookings
+- Created two separate customer bookings.
+- Booked 12 tickets and then 11 tickets.
+- Result: Both bookings appeared in the booking list. A total of 23 tickets were sold, leaving 27.
+
+## Test 3: Non-numeric Ticket Input
+- Entered "abc" as the ticket quantity.
+- Result: The program rejected the input and asked for a whole number.
+
+## Test 4: Zero Ticket Quantity
+- Entered 0 tickets.
+- Result: The program rejected the quantity because it must be greater than zero.
+
+## Test 5: Valid Booking After Invalid Input
+- Entered 1 ticket after the invalid inputs.
+- Result: The booking was accepted and the remaining inventory changed to 49.
+
+## Test 6: Booking Summary
+- Made multiple bookings and chose not to continue.
+- Result: The program displayed the customer bookings, total bookings, tickets sold, and tickets remaining.
+
+## Additional Validation Tests
+- Blank names: Tested or to be verified.
+- Invalid email address: Tested or to be verified.
+- Negative ticket quantity: Tested or to be verified.
+- Booking more tickets than available: Tested or to be verified.
+
+## Overall Result
+
+The successful booking, multiple booking, ticket quantity validation, inventory updates, and final summary features worked as expected.
