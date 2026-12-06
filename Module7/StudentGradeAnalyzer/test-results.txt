@@ -1,0 +1,46 @@
+STUDENT GRADE ANALYZER - TEST RESULTS
+
+Test 1: Regular Grades
+Input: 85, 89, 67, 84, 67
+Average: 78.40
+Highest: 89.00
+Lowest: 67.00
+Letter Grade: C
+Result: Passed
+
+Test 2: Five Zeros
+Input: 0, 0, 0, 0, 0
+Average: 0.00
+Highest: 0.00
+Lowest: 0.00
+Letter Grade: F
+Result: Passed
+
+Test 3: Five Hundreds
+Input: 100, 100, 100, 100, 100
+Average: 100.00
+Highest: 100.00
+Lowest: 100.00
+Letter Grade: A
+Result: Passed
+
+Test 4: Exact Letter Grade Boundary
+Input: 90, 90, 90, 90, 90
+Average: 90.00
+Highest: 90.00
+Lowest: 90.00
+Letter Grade: A
+Result: Passed
+
+Test 5: Negative Input
+Input: -100
+Result: Rejected with an invalid grade message. The program asked for another grade.
+Follow-up input: 85, 85, 85, 85, 85
+Average: 85.00
+Letter Grade: B
+Result: Passed
+
+Test 6: Nonnumeric Input
+Input: b
+Result: Rejected with an invalid grade message. The program asked for another grade.
+Result: Passed
